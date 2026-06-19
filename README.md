@@ -124,15 +124,15 @@ Frontend UI
 
 ### Homepage
 
-![Homepage](screenshots/homepage.png)
+<img src="assets/homepage.png" width="800">
 
 ### Autocomplete
 
-![Autocomplete](screenshots/autocomplete.png)
+<img src="assets/autocomplete.png" width="800">
 
 ### Search Results
 
-![Results](screenshots/result.png)
+<img src="assets/result.png" width="800">
 
 ---
 
